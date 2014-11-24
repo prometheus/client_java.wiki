@@ -6,7 +6,7 @@ Here's a summary of the differences:
 
 | Feature | Original | Simple  |
 |---|:-:|:-:|
-| Percentiles  | x  |  | 
+| Summary quantiles  | x  |  | 
 | Minimal dependencies   |   | x  |
 | Fixed label counts  |   | x |
 | Multiple registries  |   | x |
