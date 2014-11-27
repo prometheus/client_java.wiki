@@ -16,6 +16,6 @@ Here's a summary of the differences:
 | Protobuf export   | x |   |
 | JSON export (deprecated)  | x |  |
 | Text export |  | x |
-| Push Gateway export  |  |  | 
+| Push Gateway export  |  | x | 
 
 Unless you need percentiles or the efficiency of the protobuf export, you should use the simple client. New users should use the simple client.
