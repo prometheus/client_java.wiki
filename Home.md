@@ -18,4 +18,4 @@ Here's a summary of the differences:
 | Text export |  | x |
 | Push Gateway export  |  | x | 
 
-Unless you need percentiles or the efficiency of the protobuf export (this hasn't been benchmarked on the server side, the simpleclient is ~40% faster on the client side), you should use the simple client. New users should use the simple client.
+Unless you need percentiles or the efficiency of the protobuf export (this hasn't been benchmarked on the server side, the simpleclient is significnatly faster on the client side), you should use the simple client. New users should use the simple client.
