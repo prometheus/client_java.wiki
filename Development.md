@@ -9,6 +9,20 @@ guide: [Google Java Style](https://google.github.io/styleguide/javaguide.html). 
 development environment, you may be able to find an automatic formatter
 and adherence checker that follows these rules.
 
+## Documentation
+The client is canonically documented with Javadoc.  Running the following will produce local documentation
+in _apidocs_ directories for you to read.
+
+    $ mvn package
+
+If you use the Mavenized version of the Prometheus client, you can also instruct Maven to download the Javadoc and
+source artifacts.
+
+<strong>Alternatively</strong>, you can also look at the generated [Java Client
+Github Project Page](http://prometheus.github.io/client_java), but the raw
+Javadoc in Java source in version control should be treated as the canonical
+form of documentation.
+
 ### Building
 
     $ mvn compile
