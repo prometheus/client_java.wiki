@@ -78,6 +78,7 @@ as simple as this:
     git checkout gh-pages
     rm -r io src-html
     mv target/site/apidocs/* .
+    git add io src-html
     git status
     # Amend the branch as necessary.
     git commit
