@@ -51,6 +51,8 @@ Guide](http://central.sonatype.org/pages/apache-maven.html) before performing an
 #### Staging
     $ mvn release:clean release:prepare -Prelease
     $ mvn release:perform -Prelease
+    $ git push
+    $ mvn clean deploy
     
 Sonatype creates a staging repository per IP address, so turn off any loadbalancing over IP addresses before running these commands.
 
@@ -81,7 +83,7 @@ as simple as this:
     git add io src-html
     git status
     # Amend the branch as necessary.
-    git commit
+    git commit -a
     git push
 
 There is a Maven plugin to perform this work, but it is broken.  The
